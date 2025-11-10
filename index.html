@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+<body>
+
+    <div class="timer-container">
+        <h1>Project Deadline</h1>
+        <div class="deadline-counter">
+            <p>Time remaining:</p>
+            <div class="deadline-days">
+                <span class="day">20</span> <span class="label">Days</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="deadline.js"></script> 
+    <script>
+        // Example call: 20 seconds total time, counting down 10 days
+        timer(20, 20); 
+    </script>
+</body>
+</html>
